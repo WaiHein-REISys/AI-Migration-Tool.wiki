@@ -8,24 +8,24 @@ pipeline that migrates legacy codebases to modern target stacks using LLMs.
 ## Quick Navigation
 
 ### Getting Started
-- **[README](../README.md)** — Quick start, installation, prerequisites
-- **[Setup Wizard](Setup-Wizard.md)** — Configure a new migration target
-- **[Job Files Reference](Job-Files-Reference.md)** — YAML job file field reference
+- **[README](https://github.com/WaiHein-REISys/AI-Migration-Tool/blob/main/README.md)** — Quick start, installation, prerequisites
+- **[Setup Wizard](Setup-Wizard)** — Configure a new migration target
+- **[Job Files Reference](Job-Files-Reference)** — YAML job file field reference
 
 ### Technical Reference
-- **[Architecture](Architecture.md)** — Pipeline data-flow, module map, agent responsibilities
-- **[Pipeline Stages](Pipeline-Stages.md)** — Per-stage inputs, outputs, and config options
-- **[Agent Interactive Mode](Agent-Interactive-Mode.md)** — `--list-features`, `--status`, `--approve-plan`, `--revise-plan`
-- **[LLM Providers](LLM-Providers.md)** — All supported LLM backends with examples
-- **[Target Stacks](Target-Stacks.md)** — Built-in stacks (`simpler_grants`, `hrsa_pprs`, `snake_case`) and custom targets
+- **[Architecture](Architecture)** — Pipeline data-flow, module map, agent responsibilities
+- **[Pipeline Stages](Pipeline-Stages)** — Per-stage inputs, outputs, and config options
+- **[Agent Interactive Mode](Agent-Interactive-Mode)** — `--list-features`, `--status`, `--approve-plan`, `--revise-plan`
+- **[LLM Providers](LLM-Providers)** — All supported LLM backends with examples
+- **[Target Stacks](Target-Stacks)** — Built-in stacks (`simpler_grants`, `hrsa_pprs`, `snake_case`) and custom targets
 
 ### Customisation
-- **[Prompt Engineering](Prompt-Engineering.md)** — How prompts work, placeholders, per-target tuning
-- **[Guardrail Rules](Guardrail-Rules.md)** — All RULE-XXX rules, enforcement levels, rationale
-- **[Extending the Tool](Extending-the-Tool.md)** — New providers, stacks, mappings, rules
+- **[Prompt Engineering](Prompt-Engineering)** — How prompts work, placeholders, per-target tuning
+- **[Guardrail Rules](Guardrail-Rules)** — All RULE-XXX rules, enforcement levels, rationale
+- **[Extending the Tool](Extending-the-Tool)** — New providers, stacks, mappings, rules
 
 ### Operations
-- **[Troubleshooting](Troubleshooting.md)** — Common errors and fixes
+- **[Troubleshooting](Troubleshooting)** — Common errors and fixes
 
 ---
 
