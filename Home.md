@@ -60,7 +60,7 @@ python run_agent.py --revise-plan \
   --feedback "Flag pfm-auth imports as BLOCKED."
 ```
 
-See **[Agent Interactive Mode](Agent-Interactive-Mode.md)** for the complete reference.
+See **[Agent Interactive Mode](Agent-Interactive-Mode)** for the complete reference.
 
 ---
 
@@ -78,7 +78,7 @@ Config Ingestion → Scoping & Analysis → Plan Generation → Approval → Con
 | 4. Approval | `ApprovalGate` | Human `yes` or `.approved` marker |
 | 5. Conversion | `ConversionAgent` | `output/<feature>/` |
 
-See **[Pipeline Stages](Pipeline-Stages.md)** for full details.
+See **[Pipeline Stages](Pipeline-Stages)** for full details.
 
 ---
 
@@ -86,11 +86,11 @@ See **[Pipeline Stages](Pipeline-Stages.md)** for full details.
 
 | Concept | Where to learn more |
 |---|---|
-| Job files | [Job Files Reference](Job-Files-Reference.md) |
-| Plan revision (`--revise-plan`) | [Agent Interactive Mode](Agent-Interactive-Mode.md#--revise-plan) |
-| Approval marker (`.approved`) | [Pipeline Stages](Pipeline-Stages.md#stage-4--approval-gate) |
-| LLM soft-fail / `AI_AGENT_MODE` | [Architecture](Architecture.md#agent-mode-ai_agent_mode) |
-| Custom target registration | [Setup Wizard](Setup-Wizard.md) |
-| Guardrail rules | [Guardrail Rules](Guardrail-Rules.md) |
-| Deduplication / `--force` | [Pipeline Stages](Pipeline-Stages.md#deduplication) |
-| Prompt customisation | [Prompt Engineering](Prompt-Engineering.md) |
+| Job files | [Job Files Reference](Job-Files-Reference) |
+| Plan revision (`--revise-plan`) | [Agent Interactive Mode](Agent-Interactive-Mode#--revise-plan) |
+| Approval marker (`.approved`) | [Pipeline Stages](Pipeline-Stages#stage-4--approval-gate) |
+| LLM soft-fail / `AI_AGENT_MODE` | [Architecture](Architecture#agent-mode-ai_agent_mode) |
+| Custom target registration | [Setup Wizard](Setup-Wizard) |
+| Guardrail rules | [Guardrail Rules](Guardrail-Rules) |
+| Deduplication / `--force` | [Pipeline Stages](Pipeline-Stages#deduplication) |
+| Prompt customisation | [Prompt Engineering](Prompt-Engineering) |
